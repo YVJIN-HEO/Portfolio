@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ebeeef">
+<title>Studio 3D</title>
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; connect-src blob: data:; img-src 'self' data: blob:; font-src 'self' data:; object-src 'none'; base-uri 'none'; frame-src 'none'; form-action 'none'">
+<link rel="stylesheet" href="./studio.css">
+<link rel="icon" href="data:,">
+<script defer src="./vendor.js"></script>
+<script defer src="./studio-assets.js"></script>
+<script defer src="./studio.js"></script>
+</head>
+<body>
+<header>
+<button id="home" title="전체 스튜디오" aria-label="Studio 3D 전체 보기">
+<svg width="37" height="39" viewBox="0 0 40 42" aria-hidden="true"><path fill="currentColor" d="m2 12 17 9v19L2 31zm20 9 16-9v19l-16 9z"/><path fill="#f45b32" d="m3 9 17-9 17 9-17 9Z"/><path d="m8 20 6 3v8m13 0v-8l6-3" stroke="var(--bg)" fill="none" stroke-width="2"/></svg>
+<span>Studio <b>3D</b></span></button>
+<nav id="modes" class="seg" aria-label="작업 모드"><button id="explore" aria-pressed="true">공간 탐색</button><button id="practice" aria-pressed="false">운영 연습</button></nav>
+<div class="actions">
+<button id="find" aria-label="장비 찾기" title="장비 찾기 (⌘ K)"><i data-symbol="search"></i><span>장비 찾기</span></button>
+<button id="ui-settings" aria-label="공간 설정" title="공간 설정"><i data-symbol="sliders"></i></button>
+<button id="expand" aria-label="전체 화면" title="전체 화면"><i data-symbol="expand"></i></button>
+</div>
+</header>
+<main id="stage">
+<div id="viewport" tabindex="0" aria-label="3D 공간. 방향키로 회전, Esc로 한 단계 뒤로">
+<div id="scene-labels"></div><div id="detail-surface" hidden></div><div id="tour-guide" aria-hidden="true" hidden><span></span></div><div id="hover-label" hidden></div>
+</div>
+<div id="loading" role="status">공간 불러오는 중…</div>
+<div id="fallback" hidden></div>
+<div id="crumbs"></div>
+<div id="angleBar" class="seg" hidden aria-label="장비 보기">
+<button id="view-model" aria-pressed="true">입체</button><button id="view-square">정면</button><button id="view-drawing">조작면</button>
+</div>
+<div id="stateStrip" hidden aria-live="polite"></div>
+<div id="views" class="island">
+<button id="map-toggle" title="공간 배치도" aria-label="공간 배치도"><i data-symbol="map"></i><span>평면도</span></button>
+<button id="eye" aria-pressed="false" hidden><i data-symbol="eye"></i><span>눈높이</span></button>
+<button id="list" hidden><i data-symbol="list"></i><span>장비 목록</span></button>
+</div>
+<div id="camera" class="island">
+<button title="축소" id="far" aria-label="축소"><i data-symbol="minus"></i></button>
+<button title="확대" id="near" aria-label="확대"><i data-symbol="plus"></i></button>
+<button title="기본 시점" id="center" aria-label="기본 시점"><i data-symbol="center"></i></button>
+</div>
+<section id="heading">
+<div id="ui-level"></div><h1 id="ui-title"></h1>
+<div id="sub"></div>
+</section>
+<div id="dock" class="island" hidden></div>
+<div id="toast" role="status" hidden></div>
+</main>
+<aside id="drawer" hidden aria-label="작업 패널">
+<div class="head"><h2 id="panel-title"></h2><button id="close" aria-label="패널 닫기"><i data-symbol="x"></i></button></div>
+<div id="ui-panel"></div>
+<div id="tools"></div>
+<div id="bottom"></div>
+</aside>
+<dialog id="modal">
+<div class="head"><h2 id="modal-title"></h2><button id="cancel" aria-label="닫기"><i data-symbol="x"></i></button></div>
+<div id="finder" hidden><div class="field"><i data-symbol="search"></i><input id="query" type="search" aria-label="이름 검색" placeholder="스튜디오, 구역, 장비명" autocomplete="off"></div><div id="filters"></div><div id="results"></div></div>
+<div id="map" hidden><div id="floor-map"></div><div class="end"><button id="spacing"></button></div></div>
+<div id="prefs" hidden>
+<h3>배경색</h3><div id="colors"></div>
+<h3>전체 벽 마감</h3><div id="finishes"></div>
+<div class="between"><label for="names">공간 이름 표시</label><input id="names" type="checkbox"></div>
+<div class="between"><label for="compact">시설 A와 다른 방 사이 거리 축소</label><input id="compact" type="checkbox"></div>
+<div class="between"><label for="motion">카메라 전환 효과</label><input id="motion" type="checkbox"></div>
+<div class="end"><button id="restore">공간 설정 초기화</button></div>
+</div>
+</dialog>
+<noscript>브라우저에서 JavaScript를 허용해 주세요.</noscript>
+</body>
+</html>
