@@ -1,0 +1,14 @@
+{
+  "teamCount": 4,
+  "graceSeconds": 60,
+  "actions": [
+    { "time": 0, "op": "delay", "id": 1, "version": 1 },
+    { "time": 1000, "op": "call", "id": 2, "version": 1 },
+    { "time": 61000, "op": "pass", "id": 2, "version": 2, "nextId": 3 },
+    { "time": 63000, "op": "admit", "id": 3, "version": 2 },
+    { "time": 64000, "op": "call", "id": 4, "version": 1 },
+    { "time": 67000, "op": "admit", "id": 2, "version": 3 },
+    { "time": 124000, "op": "noshow", "id": 4, "version": 2 },
+    { "time": 125000, "op": "call", "id": 1, "version": 2 }
+  ]
+}

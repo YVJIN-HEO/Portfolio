@@ -1,0 +1,32 @@
+[
+  {
+    "action": "clock_out",
+    "time": "2026-12-18T08:00:00+09:00",
+    "result": "rejected"
+  },
+  {
+    "action": "clock_in",
+    "time": "2026-12-18T08:55:00+09:00",
+    "result": "saved"
+  },
+  {
+    "action": "clock_in",
+    "time": "2026-12-18T09:04:00+09:00",
+    "result": "unchanged"
+  },
+  {
+    "action": "clock_out",
+    "time": "2026-12-18T08:10:00+09:00",
+    "result": "rejected"
+  },
+  {
+    "action": "clock_out",
+    "time": "2026-12-18T18:05:00+09:00",
+    "result": "saved"
+  },
+  {
+    "action": "clock_out",
+    "time": "2026-12-18T18:07:00+09:00",
+    "result": "unchanged"
+  }
+]

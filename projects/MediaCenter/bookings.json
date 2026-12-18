@@ -1,0 +1,11 @@
+{
+  "rooms": [
+    { "id": 1, "name": "시설 A", "alias": null, "is_category": false },
+    { "id": 2, "name": "시설 B", "alias": null, "is_category": false }
+  ],
+  "bookings": [
+    { "id": "A-1", "studio_id": 1, "rental_date": "2030-04-01", "time_slots": [14, 10, 9, 14], "status": "CONFIRMED", "has_no_show": false },
+    { "id": "B-1", "studio_id": 2, "rental_date": "2030-04-01", "time_slots": [9, 10], "status": "CANCELLED", "has_no_show": false },
+    { "id": "B-2", "studio_id": 2, "rental_date": "2030-04-01", "time_slots": [13], "status": "PENDING", "has_no_show": false }
+  ]
+}

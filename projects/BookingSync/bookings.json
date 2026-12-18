@@ -1,0 +1,4 @@
+[
+  {"id":"1","start":540,"end":600,"equipment":["A","B"],"status":"confirmed","note":"인터뷰"},
+  {"id":"2","start":600,"end":660,"equipment":["B"],"status":"confirmed","note":"녹음"}
+]

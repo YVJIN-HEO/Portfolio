@@ -1,0 +1,67 @@
+[
+  {
+    "id": "rsv-001",
+    "facilityId": "facility-b",
+    "reservationDate": "2026-12-18",
+    "startHour": 10,
+    "endHour": 11,
+    "applicantName": "이용자 1",
+    "applicantPhone": "",
+    "applicantMemberNumber": "member-1",
+    "purpose": "보컬 녹음",
+    "status": "confirmed",
+    "updatedAt": "2026-12-18T08:10:00+09:00"
+  },
+  {
+    "id": "rsv-001b",
+    "facilityId": "facility-b",
+    "reservationDate": "2026-12-18",
+    "startHour": 11,
+    "endHour": 12,
+    "applicantName": "이용자 1",
+    "applicantPhone": "",
+    "applicantMemberNumber": "member-1",
+    "purpose": "보컬 녹음",
+    "status": "confirmed",
+    "updatedAt": "2026-12-18T08:10:00+09:00"
+  },
+  {
+    "id": "rsv-002",
+    "facilityId": "facility-d",
+    "reservationDate": "2026-12-18",
+    "startHour": 12,
+    "endHour": 14,
+    "applicantName": "이용자 2",
+    "applicantPhone": "",
+    "applicantMemberNumber": "member-2",
+    "purpose": "뮤직비디오 촬영",
+    "status": "in_use",
+    "updatedAt": "2026-12-18T11:55:00+09:00"
+  },
+  {
+    "id": "rsv-003",
+    "facilityId": "facility-a",
+    "reservationDate": "2026-12-18",
+    "startHour": 14,
+    "endHour": 16,
+    "applicantName": "이용자 3",
+    "applicantPhone": "",
+    "applicantMemberNumber": "member-3",
+    "purpose": "크로마키 촬영",
+    "status": "pending",
+    "updatedAt": "2026-12-18T09:00:00+09:00"
+  },
+  {
+    "id": "rsv-004",
+    "facilityId": "facility-e",
+    "reservationDate": "2026-12-18",
+    "startHour": 15,
+    "endHour": 16,
+    "applicantName": "이용자 4",
+    "applicantPhone": "",
+    "applicantMemberNumber": "member-4",
+    "purpose": "운영 회의",
+    "status": "confirmed",
+    "updatedAt": "2026-12-18T09:10:00+09:00"
+  }
+]
